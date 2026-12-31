@@ -1,8 +1,6 @@
 module tui-agent
 
-go 1.24.2
-
-toolchain go1.24.4
+go 1.25.0
 
 require (
 	github.com/gdamore/tcell/v2 v2.7.1
@@ -21,5 +19,5 @@ require (
 	github.com/rs/zerolog v1.33.0 // indirect
 	golang.org/x/sys v0.32.0 // indirect
 	golang.org/x/term v0.30.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
